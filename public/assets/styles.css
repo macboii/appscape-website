@@ -410,45 +410,25 @@ a:hover { color: var(--accent-hover); }
   text-align: center;
 }
 
-/* minihouse illustration (CSS only) */
+/* minihouse visual */
 .product-visual {
   aspect-ratio: 16 / 9;
   display: grid;
   place-items: center;
 }
 .product-visual--minihouse {
-  background:
-    radial-gradient(circle at 78% 28%, #fff6d8 0 9%, transparent 9.5%),
-    linear-gradient(180deg, #e6f0fd 0%, #f4f8fe 72%, #e2eedb 72%, #d5e7cb 100%);
-}
-.mh-house { width: 30%; position: relative; translate: 0 10%; }
-.mh-roof {
-  width: 100%;
-  aspect-ratio: 2 / 1;
-  background: #ff8a65;
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-.mh-body {
   position: relative;
-  width: 80%;
-  margin: 0 auto;
-  aspect-ratio: 5 / 4;
-  background: #fffdf8;
-  box-shadow: 0 16px 24px -16px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  background: linear-gradient(180deg, #57a9d7 0%, #6cb9d9 100%);
 }
-.mh-window {
+.product-visual--minihouse img {
   position: absolute;
-  top: 22%; left: 16%;
-  width: 28%; aspect-ratio: 1;
-  background: #a7c8f5;
-  border-radius: 4px;
-}
-.mh-door {
-  position: absolute;
-  bottom: 0; right: 18%;
-  width: 26%; height: 52%;
-  background: #8d6e63;
-  border-radius: 6px 6px 0 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(90deg, transparent 27%, #000 31%, #000 69%, transparent 73%);
+  mask-image: linear-gradient(90deg, transparent 27%, #000 31%, #000 69%, transparent 73%);
 }
 
 /* Contact */
