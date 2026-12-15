@@ -24,4 +24,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/privacy"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/privacy"/>
   </url>
+  <url>
+    <loc>https://appscape.io/zero-translator/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/zero-translator/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/zero-translator/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/privacy"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/zero-translator/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/privacy"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/zero-translator/support</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/support"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/support"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/zero-translator/support</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/support"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/support"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/zero-translator/terms</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/terms"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/zero-translator/terms</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/terms"/>
+  </url>
 </urlset>

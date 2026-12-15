@@ -6,6 +6,14 @@ const PAGES = {
   '/privacy': { en: '/privacy', ko: '/ko/privacy' },
   '/ko/': { en: '/', ko: '/ko/' },
   '/ko/privacy': { en: '/privacy', ko: '/ko/privacy' },
+  '/zero-translator/': { en: '/zero-translator/', ko: '/ko/zero-translator/' },
+  '/ko/zero-translator/': { en: '/zero-translator/', ko: '/ko/zero-translator/' },
+  '/zero-translator/privacy': { en: '/zero-translator/privacy', ko: '/ko/zero-translator/privacy' },
+  '/ko/zero-translator/privacy': { en: '/zero-translator/privacy', ko: '/ko/zero-translator/privacy' },
+  '/zero-translator/support': { en: '/zero-translator/support', ko: '/ko/zero-translator/support' },
+  '/ko/zero-translator/support': { en: '/zero-translator/support', ko: '/ko/zero-translator/support' },
+  '/zero-translator/terms': { en: '/zero-translator/terms', ko: '/ko/zero-translator/terms' },
+  '/ko/zero-translator/terms': { en: '/zero-translator/terms', ko: '/ko/zero-translator/terms' },
 };
 
 const COOKIE = 'lang';

@@ -1,5 +1,18 @@
 {
   "version": 1,
-  "include": ["/", "/privacy", "/ko/", "/ko/privacy"],
+  "include": [
+    "/",
+    "/privacy",
+    "/ko/",
+    "/ko/privacy",
+    "/zero-translator/",
+    "/zero-translator/privacy",
+    "/zero-translator/support",
+    "/zero-translator/terms",
+    "/ko/zero-translator/",
+    "/ko/zero-translator/privacy",
+    "/ko/zero-translator/support",
+    "/ko/zero-translator/terms"
+  ],
   "exclude": []
 }
