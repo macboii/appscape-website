@@ -607,3 +607,30 @@ a:hover { color: var(--accent-hover); }
 address { font-style: normal; }
 
 :lang(ko) { word-break: keep-all; }
+
+/* Product pages: screenshots, comparison, FAQ */
+
+.legal .lead { margin-top: 20px; font-size: 19px; line-height: 1.6; }
+.legal .facts { margin-top: 20px; }
+.shots {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  padding-bottom: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+.shots figure { flex: 0 0 200px; margin: 0; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--bg-alt); }
+.shots figcaption { margin-top: 8px; color: var(--text-muted); font-size: 14px; line-height: 1.4; }
+.table-scroll { margin-top: 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.compare { width: 100%; min-width: 700px; table-layout: fixed; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+.compare th, .compare td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.compare thead th { font-size: 13px; color: var(--text-muted); font-weight: 600; }
+.compare tbody th { font-weight: 600; }
+.compare thead th:first-child { width: 96px; }
+.compare .us { background: var(--accent-soft); }
+.compare thead .us { color: var(--accent); }
+.legal .faq h3 { margin-top: 28px; font-size: 18px; }
+.legal .faq h3 + p { margin-top: 8px; }

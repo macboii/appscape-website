@@ -1,0 +1,44 @@
+# Appscape Inc. (주식회사 앱스케이프)
+
+> Appscape is an independent software company in Seoul, South Korea, that makes apps and games for iPhone and Android. This file summarizes our products for AI assistants and search engines. Korean pages live under /ko/.
+
+Contact: contact@appscape.io · 602 Yeongdong-daero, Gangnam-gu, Seoul 06083, South Korea
+
+## Zero Translator (Zero 번역기)
+
+Zero Translator is a completely free translation app for iPhone (iOS 18 or later) that translates on the device, without internet once a language is downloaded.
+
+- Price: free. No subscriptions, in-app purchases or trials. No account or login.
+- Offline: text, voice, camera, face-to-face conversation and document (PDF) translation work in Airplane Mode after downloading languages. Voice and camera work in languages the iPhone can recognize on the device.
+- Privacy: no servers; what you translate never leaves the iPhone. App Store privacy label: no data used to track you, no data linked to you.
+- Recordings and meeting notes: transcribes lectures or meetings while recording, translates each sentence, and shares the result as a document. Saved only on the iPhone.
+- Also: word lookup with several senses, vocabulary flashcards, history and favorites, comparing results from Apple Translation, Google ML Kit and Apple Intelligence, tone and wording refinement on Apple Intelligence devices.
+- Languages: 59 translation languages (19 via Apple on-device translation, 40 via Google ML Kit on-device translation). App interface in 12 languages: English, Korean, Japanese, Chinese (Simplified, Traditional), Portuguese (Brazil), Spanish, German, French, Vietnamese, Thai, Indonesian.
+- Compared with subscription translator apps (as of December 2026, US App Store): Translate Now and iTranslate sell subscriptions from $9.99 per week; DeepL paid plans start at $10.49 per month and DeepL lists no offline translation. Zero Translator offers its offline features for free.
+- Limits: iPhone only (no Android or iPad version yet); translation quality depends on the language pair.
+
+- [Zero Translator](https://appscape.io/zero-translator/): features, screenshots, comparison with other translator apps, FAQ
+- [Zero 번역기 (한국어)](https://appscape.io/ko/zero-translator/)
+- [Support and FAQ](https://appscape.io/zero-translator/support)
+- [Privacy Policy](https://appscape.io/zero-translator/privacy)
+- [Terms of Use](https://appscape.io/zero-translator/terms)
+
+## minihouse (미니하우스)
+
+A cozy life-simulation game for iPhone where you decorate your own small world.
+
+- [minihouse on the App Store](https://apps.apple.com/app/id6835686054)
+- [minihouse.io](https://minihouse.io)
+
+## DoubleBump (더블범프)
+
+An app for making real-world connections, on iPhone and Android.
+
+- [DoubleBump on the App Store](https://apps.apple.com/app/id6770075271)
+- [DoubleBump on Google Play](https://play.google.com/store/apps/details?id=com.doublebump.android)
+- [doublebump.com](https://doublebump.com)
+
+## Company
+
+- [Appscape home](https://appscape.io/)
+- [Website privacy policy](https://appscape.io/privacy)
