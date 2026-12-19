@@ -16,6 +16,9 @@ const PAGES = {
   '/ko/zero-translator/terms': { en: '/zero-translator/terms', ko: '/ko/zero-translator/terms' },
 };
 
+// Crawlers see each URL as it is (hreflang links the two versions) instead of being sent by country.
+const BOT = /bot|crawl|spider|slurp|yeti|daum|bingpreview|facebookexternalhit|embedly|google-extended|perplexity|claude|gptbot|chatgpt|applebot/i;
+
 const COOKIE = 'lang';
 const ONE_YEAR = 60 * 60 * 24 * 365;
 
@@ -34,7 +37,7 @@ export async function onRequest({ request, next }) {
   if (chosen === 'en' || chosen === 'ko') return redirect(url, page[chosen], chosen);
 
   const isKo = url.pathname.startsWith('/ko/');
-  if (!isKo) {
+  if (!isKo && !BOT.test(request.headers.get('User-Agent') || '')) {
     const cookie = (request.headers.get('Cookie') || '').match(/(?:^|;\s*)lang=(en|ko)\b/);
     const wantKo = cookie ? cookie[1] === 'ko' : request.cf?.country === 'KR';
     if (wantKo) return redirect(url, page.ko);
