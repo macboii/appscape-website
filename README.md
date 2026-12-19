@@ -10,14 +10,16 @@ Static HTML/CSS/JS. No framework, no build step.
 public/              # deployed directory (Cloudflare Pages build output)
   index.html         # English: Home · About · Products · Contact
   privacy.html       # /privacy — website privacy policy
-  ko/                # Korean versions (/ko/, /ko/privacy) — keep in sync with English
-  _routes.json       # limits the Pages Function to the four HTML pages
+  zero-translator/   # Zero Translator: product page, privacy, terms, support
+  ko/                # Korean versions of every page — keep in sync with English
+  _routes.json       # limits the Pages Function to the localized HTML pages
   404.html
-  assets/            # styles.css, main.js, product images
+  assets/            # styles.css, main.js, product images, og/ share images
   _headers           # security + cache headers (Cloudflare Pages)
-  robots.txt, sitemap.xml, favicon.svg
+  robots.txt, sitemap.xml, llms.txt, favicon.svg
 functions/_middleware.js  # language routing: KR visitors → /ko/, others → English;
-                          # ?lang=en|ko sets a `lang` cookie that overrides country
+                          # ?lang=en|ko sets a `lang` cookie that overrides country;
+                          # search and AI crawlers are never redirected
 wrangler.toml        # Pages project config
 ```
 
@@ -36,3 +38,24 @@ Pushing `main` deploys production. Build command: none. Output directory: `publi
 ## Adding a product
 
 Copy an `<article class="product-card">` block in `public/index.html` and `public/ko/index.html` (#products).
+
+## Zero Translator
+
+On the App Store since 2026-12-17 (app ID `6847429872`). The Korean page links the
+Korean store, the English page the US store:
+https://apps.apple.com/kr/app/id6847429872 · https://apps.apple.com/us/app/id6847429872
+
+`/zero-translator/privacy` and `/zero-translator/support` are registered in App Store
+Connect — never move them.
+
+## SEO / AI search checklist
+
+When a page changes:
+
+- Update `<lastmod>` in `sitemap.xml`.
+- Keep title, description (≤160 chars), canonical, hreflang and `og:image` on every page.
+- Keep JSON-LD in sync with the visible text (product page: MobileApplication, FAQPage,
+  BreadcrumbList; support: FAQPage; home: Organization).
+- Update `llms.txt` when product facts change.
+- If the stylesheet changes, bump `styles.css?v=` on every page.
+- Add `aggregateRating` to the app's JSON-LD only once it has real App Store ratings.
