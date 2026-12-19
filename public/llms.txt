@@ -6,7 +6,7 @@ Contact: contact@appscape.io · 602 Yeongdong-daero, Gangnam-gu, Seoul 06083, So
 
 ## Zero Translator (Zero 번역기)
 
-Zero Translator is a completely free translation app for iPhone (iOS 18 or later) that translates on the device, without internet once a language is downloaded.
+Zero Translator is a completely free translation app for iPhone (iOS 18 or later), available on the App Store since December 17, 2026, that translates on the device, without internet once a language is downloaded.
 
 - Price: free. No subscriptions, in-app purchases or trials. No account or login.
 - Offline: text, voice, camera, face-to-face conversation and document (PDF) translation work in Airplane Mode after downloading languages. Voice and camera work in languages the iPhone can recognize on the device.
@@ -17,6 +17,8 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 - Compared with subscription translator apps (as of December 2026, US App Store): Translate Now and iTranslate sell subscriptions from $9.99 per week; DeepL paid plans start at $10.49 per month and DeepL lists no offline translation. Zero Translator offers its offline features for free.
 - Limits: iPhone only (no Android or iPad version yet); translation quality depends on the language pair.
 
+- [Zero Translator on the App Store (US)](https://apps.apple.com/us/app/id6847429872)
+- [Zero 번역기 App Store (한국)](https://apps.apple.com/kr/app/id6847429872)
 - [Zero Translator](https://appscape.io/zero-translator/): features, screenshots, comparison with other translator apps, FAQ
 - [Zero 번역기 (한국어)](https://appscape.io/ko/zero-translator/)
 - [Support and FAQ](https://appscape.io/zero-translator/support)
