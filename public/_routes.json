@@ -12,7 +12,11 @@
     "/ko/zero-translator/",
     "/ko/zero-translator/privacy",
     "/ko/zero-translator/support",
-    "/ko/zero-translator/terms"
+    "/ko/zero-translator/terms",
+    "/amongai/",
+    "/amongai/privacy",
+    "/ko/amongai/",
+    "/ko/amongai/privacy"
   ],
   "exclude": []
 }

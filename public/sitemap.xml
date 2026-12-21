@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://appscape.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/"/>
   </url>
   <url>
     <loc>https://appscape.io/ko/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/"/>
   </url>
@@ -71,5 +71,29 @@
     <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/zero-translator/terms"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/zero-translator/terms"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/amongai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/amongai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/amongai/privacy</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/privacy"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/amongai/privacy</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/privacy"/>
   </url>
 </urlset>

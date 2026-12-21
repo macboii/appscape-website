@@ -59,3 +59,10 @@ When a page changes:
 - Update `llms.txt` when product facts change.
 - If the stylesheet changes, bump `styles.css?v=` on every page.
 - Add `aggregateRating` to the app's JSON-LD only once it has real App Store ratings.
+
+## amongAI
+
+Chrome extension ("Cross-AI chat bridge"), coming soon to the Chrome Web Store.
+`/amongai/privacy` is the privacy policy URL for the Chrome Web Store listing — never move it.
+The store item URL is not known yet: `grep -rn AMONGAI_STORE_URL public` lists every place
+(store button, JSON-LD, home cards, llms.txt) to update once it is live.

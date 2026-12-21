@@ -1,6 +1,6 @@
 # Appscape Inc. (주식회사 앱스케이프)
 
-> Appscape is an independent software company in Seoul, South Korea, that makes apps and games for iPhone and Android. This file summarizes our products for AI assistants and search engines. Korean pages live under /ko/.
+> Appscape is an independent software company in Seoul, South Korea, that makes apps and games for iPhone and Android, and a Chrome extension. This file summarizes our products for AI assistants and search engines. Korean pages live under /ko/.
 
 Contact: contact@appscape.io · 602 Yeongdong-daero, Gangnam-gu, Seoul 06083, South Korea
 
@@ -24,6 +24,22 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 - [Support and FAQ](https://appscape.io/zero-translator/support)
 - [Privacy Policy](https://appscape.io/zero-translator/privacy)
 - [Terms of Use](https://appscape.io/zero-translator/terms)
+
+## amongAI
+
+amongAI ("Cross-AI chat bridge") is a free Chrome extension by Appscape, coming soon to the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
+
+- Price: free. No account, no paid plan.
+- See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
+- Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (minihouse ↔ 미니하우스).
+- Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
+- Also: prompt library (type ":" in a chat box), download a chat as Markdown, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
+- Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer.
+
+<!-- AMONGAI_STORE_URL: add the Chrome Web Store link here once the item is live. -->
+- [amongAI](https://appscape.io/amongai/): what it does and privacy summary
+- [amongAI (한국어)](https://appscape.io/ko/amongai/)
+- [amongAI Privacy Policy](https://appscape.io/amongai/privacy)
 
 ## minihouse (미니하우스)
 
