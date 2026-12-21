@@ -96,4 +96,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/privacy"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/privacy"/>
   </url>
+  <url>
+    <loc>https://appscape.io/linkup/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/linkup/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/linkup/"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/linkup/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/linkup/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/linkup/"/>
+  </url>
 </urlset>

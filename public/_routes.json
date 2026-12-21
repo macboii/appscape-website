@@ -16,7 +16,9 @@
     "/amongai/",
     "/amongai/privacy",
     "/ko/amongai/",
-    "/ko/amongai/privacy"
+    "/ko/amongai/privacy",
+    "/linkup/",
+    "/ko/linkup/"
   ],
   "exclude": []
 }

@@ -31,7 +31,7 @@ amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, coming
 
 - Price: free. No account, no paid plan.
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
-- Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (minihouse ↔ 미니하우스).
+- Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀).
 - Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
 - Also: prompt library (type ":" in a chat box), download a chat as Markdown, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
 - Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer.
@@ -48,13 +48,22 @@ A cozy life-simulation game for iPhone where you decorate your own small world.
 - [minihouse on the App Store](https://apps.apple.com/app/id6835686054)
 - [minihouse.io](https://minihouse.io)
 
-## DoubleBump (더블범프)
+## Linkup (formerly DoubleBump, 더블범프)
 
-An app for making real-world connections, on iPhone and Android.
+Linkup ("Map Your Connections", Korean: 나만의 인맥 지도) is a mobile app by Appscape that keeps a personal network map of the people you actually met. It is the new name of DoubleBump and is coming soon to iPhone and Android. Until that update is out, the app is on the App Store and Google Play as DoubleBump, where two people connect by bumping phones twice.
 
-- [DoubleBump on the App Store](https://apps.apple.com/app/id6770075271)
-- [DoubleBump on Google Play](https://play.google.com/store/apps/details?id=com.doublebump.android)
-- [doublebump.com](https://doublebump.com)
+- How it works (Linkup): both people open the app; nearby users appear in a list, closest first, found over Bluetooth; one taps the other and the other accepts. Nothing is recorded unless the other person accepts.
+- Digital profile card: name, title, organization, phone, email, website and social links; each field is visible to everyone, connections only, or only you. Cards stay current when a connection edits theirs, and can be saved to phone contacts.
+- Meeting record: the date of every meeting, and the place only if place recording is turned on (off by default). Photos, notes and voice memos can be added, each with its own visibility.
+- Sharing with people without the app: a QR code or link opens the card in a browser, where it can be saved to contacts without signing up.
+- Connections come only from meeting in person: no online friend requests, followers or public posts. Messages are only between connected people.
+- Price: free.
+
+- [Linkup](https://appscape.io/linkup/): how it works, features, privacy summary, FAQ
+- [Linkup (한국어)](https://appscape.io/ko/linkup/)
+- [DoubleBump on the App Store](https://apps.apple.com/app/id6770075271) (current version)
+- [DoubleBump on Google Play](https://play.google.com/store/apps/details?id=com.doublebump.android) (current version)
+- [doublebump.com](https://doublebump.com): current DoubleBump site, privacy policy and terms
 
 ## Company
 
