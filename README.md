@@ -62,7 +62,7 @@ When a page changes:
 
 ## amongAI
 
-Chrome extension ("Cross-AI chat bridge"), coming soon to the Chrome Web Store.
+Chrome extension ("amongAI: Cross AI Session Manager"), coming soon to the Chrome Web Store.
 `/amongai/privacy` is the privacy policy URL for the Chrome Web Store listing — never move it.
 The store item URL is not known yet: `grep -rn AMONGAI_STORE_URL public` lists every place
 (store button, JSON-LD, home cards, llms.txt) to update once it is live.
