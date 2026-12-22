@@ -34,7 +34,7 @@
       "name": "amongAI",
       "alternateName": "amongAI: Cross AI Session Manager",
       "url": "https://appscape.io/amongai/",
-      "description": "amongAI is a free Chrome extension made by Appscape. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI. No account and no server: your data stays in your browser. An optional paid plan, amongAI Pro, is coming soon.",
+      "description": "amongAI is a free Chrome extension made by Appscape. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI. No account and no server: your data stays in your browser. Free includes 300 hand-overs a month; amongAI Pro makes them unlimited.",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome",
       "inLanguage": ["en", "ko", "ja"],
@@ -49,11 +49,18 @@
         "availability": "https://schema.org/InStock",
         "url": "https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd"
       },
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "amongAI Pro (monthly)", "value": "US$2.99" },
+        { "@type": "PropertyValue", "name": "amongAI Pro (yearly)", "value": "US$19.99" },
+        { "@type": "PropertyValue", "name": "amongAI Pro (lifetime)", "value": "US$49.99" }
+      ],
       "featureList": [
         "One side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn and single message",
         "Search titles and the text of chats you've opened, tolerant of small typos, Korean initial consonants and Korean/English spelling",
         "Drag a project, chat, turn or single message onto another AI's chat box to put it in; long content goes in as a file; you press send yourself",
-        "Prompt library (type \":\" in a chat box), download a chat as Markdown, backup file",
+        "Favorites: save a message, selected text, a code block or an image from any of the three AIs with ☆ or by dragging it into the panel, then drag it into another AI (images are attached)",
+        "Search, then send: tick results or send them all to an open chat or a new chat in another AI",
+        "Prompt library (type \":\" in a chat box), export a chat as Markdown, PDF, text, HTML or JSON, backup file",
         "Shortcuts: Alt+Shift+A opens the panel, Alt+Shift+P opens prompts"
       ],
       "image": "https://appscape.io/assets/products/amongai-icon.png",
@@ -122,8 +129,10 @@
         <li><strong>See everything.</strong> One side panel lists your chats from ChatGPT, Claude and Gemini — by project (Gemini: notebook), chat, turn (a question and its answer) and single message.</li>
         <li><strong>Find.</strong> Search titles and the text of chats you’ve opened. Small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀) still match.</li>
         <li><strong>Drag to hand over.</strong> Drag a whole project, a chat, a turn or a single message onto another AI’s chat box, and it’s put in. Long content goes in as a file. You always press send yourself.</li>
+        <li><strong>Search, then send.</strong> Type a keyword, tick the results you want (or send them all) and pick where they go: a chat you have open, a new chat, or another chat in any of the three AIs.</li>
+        <li><strong>Favorites.</strong> Keep the pieces worth keeping — a message, selected text, a code block or an image. Click ☆ next to it or drag it into the panel. Drag a favorite into another AI and the text goes in with the images attached. Favorites stay even if the original chat is deleted.</li>
       </ul>
-      <p>Also: a prompt library (type “:” in a chat box), download a chat as Markdown, and a backup file. Shortcuts: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> opens the panel, <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> opens prompts.</p>
+      <p>Also: a prompt library (type “:” in a chat box, with fill-in blanks), export a chat as Markdown, PDF, text, HTML or JSON, recent searches, and a backup file. Shortcuts: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> opens the panel, <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> opens prompts.</p>
 
       <h2>Privacy</h2>
       <ul>
@@ -131,17 +140,17 @@
         <li>Appscape runs no server for amongAI and receives none of this data.</li>
         <li>No analytics, tracking or ads. Login cookies and tokens of AI sites are never stored or sent anywhere.</li>
         <li>It never sends messages by itself, and it doesn’t summarize or use any AI service.</li>
-        <li>If you buy Pro later, the extension checks your license key with Polar, our payment provider. Only the key is sent — never your chats.</li>
+        <li>If you buy Pro, the extension checks your license key with Polar, our payment provider, about once a day. Only the key is sent — never your chats.</li>
       </ul>
       <p>Read the full <a href="/amongai/privacy">Privacy Policy</a>.</p>
 
       <h2 id="pricing">Pricing</h2>
-      <p>amongAI is free today, with no limits. A paid plan, amongAI Pro, is coming soon.</p>
       <ul>
-        <li><strong>Free.</strong> Viewing, search, the prompt library, Markdown download and backup are free and unlimited. Once Pro launches, handing over to another AI (putting content into an AI’s chat box) is free up to 300 times a month. Past that, the content is copied to your clipboard so you can still paste it yourself.</li>
-        <li><strong>Pro (coming soon).</strong> Unlimited hand-overs. US$2.99 a month, US$19.99 a year, or US$49.99 once for lifetime use.</li>
+        <li><strong>Free.</strong> Viewing, search, favorites, the prompt library, exports and backup are free and unlimited. Handing over to another AI (putting chat content into an AI’s chat box) is free up to 300 times a month — sending several chats at once counts as one, and inserting only a prompt doesn’t count. Past that, the content is copied to your clipboard so you can still paste it yourself. The count resets on the 1st of each month.</li>
+        <li><strong>Pro.</strong> Unlimited hand-overs. US$2.99 a month, US$19.99 a year, or US$49.99 once for lifetime use.</li>
       </ul>
-      <p>Pro will be sold through <a href="https://polar.sh" rel="noopener">Polar</a>, our merchant of record, which handles payment and sales tax. You get a license key to paste into Settings — no account. Cancel anytime, and get a full refund within 14 days of your first purchase. See the <a href="/amongai/terms">Terms of Use</a>.</p>
+      <p class="store-cta"><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_lnbOf1Z6GaIQhQTdS6z6Q182q8k8WN6VbGbLp0t9xDF" rel="noopener">Pro yearly · US$19.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_uK2JFAJvmUhjgeDD6BJGPnYlmx1NHGDRuT5WP0ZH3mM" rel="noopener">Monthly · US$2.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_xqmmhV4FR7mDgJjx80pcQHwgjGVMAxhcXyYzL3Pzfpm" rel="noopener">Lifetime · US$49.99</a></p>
+      <p>Pro is sold through <a href="https://polar.sh" rel="noopener">Polar</a>, our merchant of record, which handles payment and sales tax. After checkout, Polar emails you a license key: paste it into amongAI › Settings › amongAI Pro — no account. Switch plans, cancel or find your key in the <a href="https://polar.sh/appscape-inc/portal" rel="noopener">customer portal</a>. Full refund within 14 days of your first purchase (contact@appscape.io). See the <a href="/amongai/terms">Terms of Use</a>.</p>
     </div>
   </main>
 

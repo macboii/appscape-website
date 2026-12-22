@@ -34,7 +34,7 @@
       "name": "amongAI",
       "alternateName": "amongAI: Cross AI Session Manager",
       "url": "https://appscape.io/ko/amongai/",
-      "description": "amongAI는 앱스케이프가 만든 무료 Chrome 확장입니다. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘길 수 있습니다. 계정과 서버가 없어 데이터는 브라우저 안에만 남습니다. 선택형 유료 요금제 amongAI Pro는 곧 출시됩니다.",
+      "description": "amongAI는 앱스케이프가 만든 무료 Chrome 확장입니다. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘길 수 있습니다. 계정과 서버가 없어 데이터는 브라우저 안에만 남습니다. 무료로 한 달 300회 넘기기, amongAI Pro는 무제한입니다.",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome",
       "inLanguage": ["ko", "en", "ja"],
@@ -49,11 +49,18 @@
         "availability": "https://schema.org/InStock",
         "url": "https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd"
       },
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "amongAI Pro (월간)", "value": "US$2.99" },
+        { "@type": "PropertyValue", "name": "amongAI Pro (연간)", "value": "US$19.99" },
+        { "@type": "PropertyValue", "name": "amongAI Pro (평생)", "value": "US$49.99" }
+      ],
       "featureList": [
         "사이드 패널 하나에서 ChatGPT·Claude·Gemini 대화를 프로젝트(Gemini는 노트북), 대화, 턴, 메시지 단위로 보기",
         "제목과 열어 본 대화의 본문 검색. 작은 오타, 한글 초성, 한글·영문 표기(excel ↔ 엑셀)도 찾음",
         "프로젝트·대화·턴·메시지를 다른 AI 입력창에 끌어 놓으면 입력. 긴 내용은 파일로 넣음. 전송은 직접",
-        "프롬프트 모음(입력창에서 \":\" 입력), 대화를 Markdown으로 내려받기, 백업 파일",
+        "즐겨찾기: 세 AI 화면에서 메시지·선택한 글·코드 블록·이미지를 ☆나 패널로 끌어와 저장하고, 다른 AI에 끌어 넣으면 이미지까지 첨부",
+        "검색해서 보내기: 결과를 골라서 또는 모두, 열린 대화나 다른 AI의 새 대화로",
+        "프롬프트 모음(입력창에서 \":\" 입력), 대화를 Markdown·PDF·텍스트·HTML·JSON으로 내보내기, 백업 파일",
         "단축키: Alt+Shift+A 패널 열기, Alt+Shift+P 프롬프트 열기"
       ],
       "image": "https://appscape.io/assets/products/amongai-icon.png",
@@ -122,8 +129,10 @@
         <li><strong>한눈에 보기.</strong> 사이드 패널 하나에서 ChatGPT·Claude·Gemini 대화를 모두 봅니다. 프로젝트(Gemini는 노트북), 대화, 턴(질문 하나와 그 답), 메시지 하나 단위로 나눠 볼 수 있습니다.</li>
         <li><strong>찾기.</strong> 제목과 열어 본 대화의 본문을 검색합니다. 작은 오타나 한글 초성, 한글·영문 표기(excel ↔ 엑셀)로도 찾습니다.</li>
         <li><strong>끌어서 넘기기.</strong> 프로젝트, 대화, 턴, 메시지 하나를 다른 AI의 입력창에 끌어 놓으면 그대로 들어갑니다. 긴 내용은 파일로 넣습니다. 전송은 항상 직접 누릅니다.</li>
+        <li><strong>검색해서 보내기.</strong> 키워드를 치고 원하는 결과를 골라(또는 모두) 보낼 곳을 고르면 됩니다. 지금 열린 대화, 새 대화, 세 AI의 다른 대화 어디로든.</li>
+        <li><strong>즐겨찾기.</strong> 남겨 둘 조각만 모읍니다. 메시지, 선택한 글, 코드 블록, 이미지 옆의 ☆를 누르거나 패널로 끌어오면 저장됩니다. 즐겨찾기를 다른 AI에 끌어 놓으면 글과 함께 이미지도 첨부됩니다. 원래 대화를 지워도 남습니다.</li>
       </ul>
-      <p>그 밖에 프롬프트 모음(입력창에서 “:” 입력), 대화를 Markdown으로 내려받기, 백업 파일을 지원합니다. 단축키는 <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>(패널 열기), <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>(프롬프트 열기)입니다.</p>
+      <p>그 밖에 프롬프트 모음(입력창에서 “:” 입력, 빈칸 채우기), 대화를 Markdown·PDF·텍스트·HTML·JSON으로 내보내기, 최근 검색어, 백업 파일을 지원합니다. 단축키는 <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>(패널 열기), <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>(프롬프트 열기)입니다.</p>
 
       <h2>개인정보</h2>
       <ul>
@@ -131,17 +140,17 @@
         <li>앱스케이프는 amongAI용 서버를 두지 않으며, 이 데이터를 받지 않습니다.</li>
         <li>분석·추적·광고가 없습니다. AI 사이트의 로그인 쿠키나 토큰은 저장하지도, 어디로 보내지도 않습니다.</li>
         <li>메시지를 스스로 보내지 않고, 요약하거나 AI 서비스를 쓰지도 않습니다.</li>
-        <li>나중에 Pro를 구매하면, 확장이 결제 대행사 Polar에 라이선스 키를 확인합니다. 보내는 것은 키뿐이며 대화는 보내지 않습니다.</li>
+        <li>Pro를 구매하면 확장이 결제 대행사 Polar에 라이선스 키를 하루에 한 번쯤 확인합니다. 보내는 것은 키뿐이며 대화는 보내지 않습니다.</li>
       </ul>
       <p>자세한 내용은 <a href="/ko/amongai/privacy">개인정보 처리방침</a>을 확인하세요.</p>
 
       <h2 id="pricing">요금</h2>
-      <p>amongAI는 지금 제한 없이 무료입니다. 유료 요금제 amongAI Pro는 곧 출시됩니다.</p>
       <ul>
-        <li><strong>무료.</strong> 보기, 검색, 프롬프트 모음, Markdown 내려받기, 백업은 무료·무제한입니다. Pro가 출시되면 다른 AI로 넘기기(AI 입력창에 내용 넣기)는 한 달에 300회까지 무료입니다. 그 뒤에는 클립보드에 복사해 주므로 직접 붙여 넣을 수 있습니다.</li>
-        <li><strong>Pro (출시 예정).</strong> 넘기기 무제한. 월 US$2.99, 연 US$19.99, 또는 평생 이용 US$49.99(1회 결제).</li>
+        <li><strong>무료.</strong> 보기, 검색, 즐겨찾기, 프롬프트 모음, 내보내기, 백업은 무료·무제한입니다. 다른 AI로 넘기기(AI 입력창에 대화 내용 넣기)는 한 달에 300회까지 무료입니다. 여러 대화를 한 번에 넣어도 1회이고, 프롬프트만 넣는 것은 세지 않습니다. 300회를 넘기면 클립보드에 복사해 주므로 직접 붙여 넣을 수 있습니다. 매달 1일에 다시 채워집니다.</li>
+        <li><strong>Pro.</strong> 넘기기 무제한. 월 US$2.99, 연 US$19.99, 또는 평생 이용 US$49.99(1회 결제).</li>
       </ul>
-      <p>Pro는 판매 대행자(Merchant of Record)인 <a href="https://polar.sh" rel="noopener">Polar</a>를 통해 판매되며, 결제와 세금은 Polar가 처리합니다. 구매하면 설정에 붙여 넣을 라이선스 키를 받습니다. 계정은 필요 없습니다. 언제든 해지할 수 있고, 최초 구매 후 14일 안에는 전액 환불됩니다. 자세한 내용은 <a href="/ko/amongai/terms">이용약관</a>을 확인하세요.</p>
+      <p class="store-cta"><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_lnbOf1Z6GaIQhQTdS6z6Q182q8k8WN6VbGbLp0t9xDF" rel="noopener">Pro 연간 · US$19.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_uK2JFAJvmUhjgeDD6BJGPnYlmx1NHGDRuT5WP0ZH3mM" rel="noopener">월간 · US$2.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_xqmmhV4FR7mDgJjx80pcQHwgjGVMAxhcXyYzL3Pzfpm" rel="noopener">평생 · US$49.99</a></p>
+      <p>Pro는 판매 대행자(Merchant of Record)인 <a href="https://polar.sh" rel="noopener">Polar</a>를 통해 판매되며, 결제와 세금은 Polar가 처리합니다. 결제하면 Polar가 라이선스 키를 이메일로 보냅니다. amongAI › 설정 › amongAI Pro에 붙여 넣으면 됩니다(계정 필요 없음). 요금제 변경·해지·키 다시 보기는 <a href="https://polar.sh/appscape-inc/portal" rel="noopener">고객 포털</a>에서 할 수 있습니다. 최초 구매 후 14일 안에는 전액 환불됩니다(contact@appscape.io). 자세한 내용은 <a href="/ko/amongai/terms">이용약관</a>을 확인하세요.</p>
     </div>
   </main>
 
