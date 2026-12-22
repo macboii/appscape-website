@@ -29,7 +29,7 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 
 amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, available on the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
 
-- Price: free today with no limits. No account. An optional paid plan, amongAI Pro, is coming soon: unlimited hand-overs for US$3.99/month, US$29/year or US$49 lifetime, sold through Polar (merchant of record), with a full refund within 14 days of a payment. When Pro launches, Free keeps viewing, search, prompts, Markdown download and backup unlimited, and allows 300 hand-overs a month (after that, content is copied to the clipboard).
+- Price: free today with no limits. No account. An optional paid plan, amongAI Pro, is coming soon: unlimited hand-overs for US$2.99/month, US$19.99/year or US$49.99 lifetime, sold through Polar (merchant of record), with a full refund within 14 days of a payment. When Pro launches, Free keeps viewing, search, prompts, Markdown download and backup unlimited, and allows 300 hand-overs a month (after that, content is copied to the clipboard).
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
 - Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀).
 - Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
