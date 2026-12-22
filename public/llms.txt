@@ -27,7 +27,7 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 
 ## amongAI
 
-amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, coming soon to the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
+amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, available on the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
 
 - Price: free. No account, no paid plan.
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
@@ -36,7 +36,7 @@ amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, coming
 - Also: prompt library (type ":" in a chat box), download a chat as Markdown, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
 - Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer.
 
-<!-- AMONGAI_STORE_URL: add the Chrome Web Store link here once the item is live. -->
+- [amongAI on the Chrome Web Store](https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd)
 - [amongAI](https://appscape.io/amongai/): what it does and privacy summary
 - [amongAI (한국어)](https://appscape.io/ko/amongai/)
 - [amongAI Privacy Policy](https://appscape.io/amongai/privacy)

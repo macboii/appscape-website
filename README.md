@@ -62,7 +62,7 @@ When a page changes:
 
 ## amongAI
 
-Chrome extension ("amongAI: Cross AI Session Manager"), coming soon to the Chrome Web Store.
+Chrome extension ("amongAI: Cross AI Session Manager"), live on the Chrome Web Store:
+https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd
+(item ID `iegpkncmkfkpeedgeonkmbaffbibbpnd`).
 `/amongai/privacy` is the privacy policy URL for the Chrome Web Store listing — never move it.
-The store item URL is not known yet: `grep -rn AMONGAI_STORE_URL public` lists every place
-(store button, JSON-LD, home cards, llms.txt) to update once it is live.
