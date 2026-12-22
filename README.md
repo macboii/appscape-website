@@ -66,3 +66,7 @@ Chrome extension ("amongAI: Cross AI Session Manager"), live on the Chrome Web S
 https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd
 (item ID `iegpkncmkfkpeedgeonkmbaffbibbpnd`).
 `/amongai/privacy` is the privacy policy URL for the Chrome Web Store listing — never move it.
+`/amongai/terms` holds the Terms of Use and refund policy (`#refunds`) for amongAI Pro, sold through Polar.
+Pro is shown as "coming soon" (the extension's `PAYWALL` is still off). When it launches: change
+"coming soon" in the pricing section, privacy section 4 and llms.txt, add the Polar checkout link,
+and update the Chrome Web Store description and privacy disclosures.

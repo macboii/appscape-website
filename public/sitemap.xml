@@ -86,15 +86,27 @@
   </url>
   <url>
     <loc>https://appscape.io/amongai/privacy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/privacy"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/privacy"/>
   </url>
   <url>
     <loc>https://appscape.io/ko/amongai/privacy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/privacy"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/privacy"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/amongai/terms</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/terms"/>
+  </url>
+  <url>
+    <loc>https://appscape.io/ko/amongai/terms</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appscape.io/amongai/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/terms"/>
   </url>
   <url>
     <loc>https://appscape.io/linkup/</loc>

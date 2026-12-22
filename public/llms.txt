@@ -29,17 +29,18 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 
 amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, available on the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
 
-- Price: free. No account, no paid plan.
+- Price: free today with no limits. No account. An optional paid plan, amongAI Pro, is coming soon: unlimited hand-overs for US$3.99/month, US$29/year or US$49 lifetime, sold through Polar (merchant of record), with a full refund within 14 days of a payment. When Pro launches, Free keeps viewing, search, prompts, Markdown download and backup unlimited, and allows 300 hand-overs a month (after that, content is copied to the clipboard).
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
 - Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀).
 - Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
 - Also: prompt library (type ":" in a chat box), download a chat as Markdown, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
-- Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer.
+- Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer. Once Pro is available, the only outside request is a license key check with Polar, made only if you enter a key.
 
 - [amongAI on the Chrome Web Store](https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd)
 - [amongAI](https://appscape.io/amongai/): what it does and privacy summary
 - [amongAI (한국어)](https://appscape.io/ko/amongai/)
 - [amongAI Privacy Policy](https://appscape.io/amongai/privacy)
+- [amongAI Terms of Use, including refunds](https://appscape.io/amongai/terms)
 
 ## minihouse (미니하우스)
 

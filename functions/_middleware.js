@@ -18,6 +18,8 @@ const PAGES = {
   '/ko/amongai/': { en: '/amongai/', ko: '/ko/amongai/' },
   '/amongai/privacy': { en: '/amongai/privacy', ko: '/ko/amongai/privacy' },
   '/ko/amongai/privacy': { en: '/amongai/privacy', ko: '/ko/amongai/privacy' },
+  '/amongai/terms': { en: '/amongai/terms', ko: '/ko/amongai/terms' },
+  '/ko/amongai/terms': { en: '/amongai/terms', ko: '/ko/amongai/terms' },
 };
 
 // Crawlers see each URL as it is (hreflang links the two versions) instead of being sent by country.
