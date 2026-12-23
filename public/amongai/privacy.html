@@ -48,45 +48,80 @@
   <main id="main" class="legal">
     <div class="container">
       <h1>amongAI Privacy Policy</h1>
-      <p class="updated">Last updated: December 22, 2026</p>
+      <p class="updated">Last updated: December 23, 2026</p>
 
-      <p>This Privacy Policy explains how Appscape Inc. (“Appscape”, “we”, “us”) handles information in the amongAI Chrome extension (the “Extension”). The website appscape.io is covered by the <a href="/privacy">website Privacy Policy</a>.</p>
+      <p><strong>amongAI does not collect your AI chats.</strong> Your chats, folders, favorites, prompts and search history stay in your browser on your computer. Our server holds only what an account needs: who you are, how many times you handed content over this month, and whether you paid.</p>
+      <p>This Privacy Policy explains how Appscape Inc. (“Appscape”, “we”, “us”) handles information in the amongAI Chrome extension (the “Extension”). Sections 4 to 7 on accounts and payments apply from version 1.1, which requires signing in. Version 1.0 has no account and sends nothing to a server. The website appscape.io is covered by the <a href="/privacy">website Privacy Policy</a>.</p>
 
       <h2>1. What the Extension accesses</h2>
-      <p>On chatgpt.com, claude.ai and gemini.google.com, the Extension reads the chat list (titles and links). When you open or use a chat in the panel, it reads that chat’s text. It inserts text or files into a chat box you choose. It never presses send.</p>
+      <p>On chatgpt.com, claude.ai and gemini.google.com, the Extension reads the chat list (titles and links). When you open, search with, drag, send or export a chat in the panel, it reads that chat’s text. If that chat isn’t open when you drag or send it, the Extension opens it briefly in a background tab, reads it and closes the tab. It inserts text or files into a chat box you choose. It never presses send.</p>
+      <p>When you save an image or file to favorites, the Extension saves a copy or a link on your computer. If the image is on another server, Chrome asks for your permission first.</p>
 
-      <h2>2. Fast import (ChatGPT, Claude)</h2>
-      <p>To list chats and load a chat’s text quickly, the Extension asks the site for them from inside the site’s own page, using your existing login. Fast import is off by default; it runs only for the sites you turn on yourself in Settings, and you can turn it off again at any time. If it fails, the Extension falls back to reading the page and does not retry.</p>
-
-      <h2>3. Where data is stored</h2>
-      <p>Chat lists, the text of chats you opened (kept for search), prompts and settings are stored only in your browser on this computer (IndexedDB and chrome.storage). Appscape runs no server for this Extension and receives none of this data.</p>
-
-      <h2>4. amongAI Pro and Polar</h2>
-      <p>amongAI Pro, an optional paid plan, is coming soon. This section applies once it is available; the current version of the Extension does not contact Polar.</p>
+      <h2>2. Optional features you turn on</h2>
       <ul>
-        <li><strong>Buying Pro.</strong> Pro is sold through Polar (Polar Software Inc.), the merchant of record. You enter your payment details on Polar’s checkout, and Polar handles them under its own <a href="https://polar.sh/legal/privacy" rel="noopener">Privacy Policy</a>. Appscape does not receive your card details. Polar shares with us the order details we need to deliver and support your purchase: your email address, the name and country you gave at checkout, the plan, the amount and the license key’s status. We use them only to deliver the license, answer support and refund requests, and keep the records that tax and accounting law requires.</li>
-        <li><strong>License key check.</strong> Only if you paste a license key into Settings, the Extension sends that key, Appscape’s Polar organization ID and the ID of the Pro license to Polar’s license API (api.polar.sh) to confirm it, and again about once a day while the key is saved. It sends no chat content, prompts, usage counts or anything else. Removing the key in Settings stops this.</li>
-        <li><strong>Monthly count.</strong> Once Pro launches, the Extension counts how many times you hand content over to another AI each month, to apply the Free limit. The count (a month and a number) is kept only in chrome.storage.local on this computer. It is not sent to Appscape or anyone else.</li>
+        <li><strong>Fast import (ChatGPT, Claude).</strong> To list chats and load a chat’s text quickly, the Extension asks the site for them from inside the site’s own page, using your existing login. If it fails, the Extension falls back to reading the page and does not retry.</li>
+        <li><strong>Organizing projects on the site.</strong> The Extension can create a project (Gemini: notebook) and move a chat into it on the site, after showing you what will change and asking you to confirm.</li>
+      </ul>
+      <p>Both are off by default. They run only for the sites you turn on in Settings and only when you act, and you can turn them off at any time.</p>
+
+      <h2>3. What stays on your computer</h2>
+      <p>Chat lists, the text of chats you used (kept for search), folders, favorites, prompts, search history and settings are stored only in your browser on this computer (IndexedDB and chrome.storage). We do not receive any of it.</p>
+
+      <h2>4. Your account</h2>
+      <p>You sign in with Google. We keep the following on our server:</p>
+      <ul>
+        <li><strong>Account details from Google:</strong> your email address, name, profile picture address and Google account ID. We use them to sign you in and to show your account in the panel.</li>
+        <li><strong>Sign-in records:</strong> the time, IP address and browser type of a sign-in, used to keep your account secure.</li>
+        <li><strong>Hand-over count:</strong> how many times you handed content over this month. Each hand-over is recorded only as a random ID, a time and whether it succeeded, so that it is counted once. We do not record which chat it was or where it went.</li>
+        <li><strong>Payment status:</strong> your plan, its status and end date, and Polar’s customer, order and subscription IDs.</li>
+      </ul>
+      <p>We use information received from Google only to provide the account. We don’t use it for advertising, and we don’t sell it.</p>
+
+      <h2>5. Payments</h2>
+      <p>amongAI Pro is sold through Polar (Polar Software Inc.), the merchant of record. You enter your payment details on Polar’s checkout, and Polar handles them under its own <a href="https://polar.sh/legal/privacy" rel="noopener">Privacy Policy</a>. We never receive your card details. When you start a checkout, we send Polar your email address and amongAI account ID so the purchase is linked to your account. Polar shares with us the order details we need to provide Pro, answer support and refund requests, and keep records required by law: your email address, the name and country you gave at checkout, the plan and the amount.</p>
+
+      <h2>6. Service providers</h2>
+      <p>We share information only with the providers that run the service:</p>
+      <ul>
+        <li><strong>Supabase, Inc.</strong> — hosts our sign-in and database (section 4). Data is stored in the United States (Northern California).</li>
+        <li><strong>Google LLC</strong> — Google sign-in.</li>
+        <li><strong>Polar Software Inc.</strong> (United States) — payments, receipts and subscriptions (section 5).</li>
+      </ul>
+      <p>Information is sent to them over an encrypted connection when you sign in, hand content over or pay. If you don’t want this, you can choose not to sign in, but the Extension needs an account to work.</p>
+
+      <h2>7. How long we keep it</h2>
+      <ul>
+        <li>Account details, hand-over counts and payment status: until you delete your account.</li>
+        <li>Individual hand-over records: up to 90 days.</li>
+        <li>After you delete your account: order, subscription and customer IDs from Polar are kept for 5 years, without your email or name, as required by Korean e-commerce law.</li>
+        <li>After you delete your account: a one-way hash of your Google account ID and the month of deletion are kept until the end of the following month, so the free monthly count can’t be reset by signing up again.</li>
       </ul>
 
-      <h2>5. What the Extension doesn’t do</h2>
+      <h2>8. What the Extension doesn’t do</h2>
       <ul>
         <li>No analytics, tracking or ads.</li>
-        <li>No sale or transfer of data, other than the license key check with Polar described in section 4.</li>
-        <li>Login cookies or tokens of AI sites are never stored or sent anywhere.</li>
+        <li>No sale of data, and no sharing beyond the providers in section 6.</li>
+        <li>Login cookies or tokens of AI sites are never stored or sent to us or anyone else.</li>
         <li>No remote code.</li>
       </ul>
 
-      <h2>6. Your control</h2>
-      <p>In Settings, you can clear the chat list and the remembered chat text, and export or import a backup file. Uninstalling the Extension removes all of its data.</p>
+      <h2>9. Your control</h2>
+      <ul>
+        <li>In Settings, you can clear the chat list and the remembered chat text, and export or import a backup file.</li>
+        <li>In Settings › Account, you can sign out or delete your account. Deleting your account removes your information from our server except the records listed in section 7. Data on your computer stays until you clear it.</li>
+        <li>Uninstalling the Extension removes its data from your computer, but not your account. Delete your account first if you want both gone.</li>
+        <li>To see, correct or delete your information, or to ask us to stop using it, email <a href="mailto:contact@appscape.io">contact@appscape.io</a>.</li>
+      </ul>
+      <p>amongAI is not intended for children under 14, and we don’t knowingly collect their information.</p>
 
-      <h2>7. Chrome Web Store User Data Policy</h2>
+      <h2>10. Chrome Web Store User Data Policy</h2>
       <p>amongAI’s use of data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies" rel="noopener">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
 
-      <h2>8. Changes to this policy</h2>
+      <h2>11. Changes to this policy</h2>
       <p>We may update this policy. The date above shows the latest revision.</p>
 
-      <h2>9. Contact</h2>
+      <h2>12. Contact</h2>
+      <p>For privacy questions and requests:</p>
       <p>Appscape Inc. (<span lang="ko">주식회사 앱스케이프</span>)<br>602 Yeongdong-daero, Gangnam-gu, Seoul 06083, South Korea<br>Email: <a href="mailto:contact@appscape.io">contact@appscape.io</a></p>
     </div>
   </main>
