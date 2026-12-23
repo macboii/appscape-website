@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment complete | amongAI</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css?v=20261219">
+</head>
+<body>
+  <main id="main" class="legal">
+    <div class="container" data-l="en">
+      <h1>Thank you! Your payment is complete.</h1>
+      <p>Your amongAI account switches to <strong>Pro</strong> automatically. There is no license key to enter.</p>
+      <p>Go back to the amongAI side panel. If it still says Free after a minute, open Settings &gt; Account and press “Recheck payment”.</p>
+      <p>You can close this tab. Need help? <a href="mailto:contact@appscape.io">contact@appscape.io</a></p>
+    </div>
+    <div class="container" data-l="ko" lang="ko" hidden>
+      <h1>결제가 완료되었습니다. 감사합니다!</h1>
+      <p>amongAI 계정이 자동으로 <strong>Pro</strong>로 바뀝니다. 라이선스 키를 넣을 필요가 없습니다.</p>
+      <p>amongAI 사이드 패널로 돌아가세요. 1분이 지나도 Free로 보이면 설정 &gt; 계정에서 [결제 다시 확인]을 눌러 주세요.</p>
+      <p>이 탭은 닫아도 됩니다. 문의: <a href="mailto:contact@appscape.io">contact@appscape.io</a></p>
+    </div>
+  </main>
+  <script>
+    if (/^ko\b/i.test(navigator.language)) {
+      document.documentElement.lang = 'ko';
+      document.title = '결제 완료 | amongAI';
+      document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.dataset.l !== 'ko'; });
+    }
+  </script>
+</body>
+</html>
