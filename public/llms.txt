@@ -29,14 +29,14 @@ Zero Translator is a completely free translation app for iPhone (iOS 18 or later
 
 amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, available on the Chrome Web Store. Find your ChatGPT, Claude and Gemini chats in one place and hand just the part you need to another AI.
 
-- Price: Free plan with no account: viewing, search, favorites, prompts, exports and backup are unlimited, and 300 hand-overs a month (several chats at once count as one; prompts alone don't count; after that, content is copied to the clipboard). amongAI Pro: unlimited hand-overs for US$2.99/month, US$19.99/year or US$49.99 lifetime, sold through Polar (merchant of record) with a license key; full refund within 14 days of the first purchase (automatic renewals are not covered).
+- Price: Free plan (sign in with Google): viewing, search, favorites, prompts, exports and backup are unlimited, and 300 hand-overs a month (several chats at once count as one; prompts alone don't count; after that, you can copy the content and paste it yourself). amongAI Pro: unlimited hand-overs for US$2.99/month, US$19.99/year or US$49.99 lifetime, bought in the extension (Settings > Account), linked to your account and sold through Polar (merchant of record); full refund within 14 days of the first purchase (automatic renewals are not covered).
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
 - Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀).
 - Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
 - Search, then send: tick search results (or send them all) to an open chat or a new chat in another AI.
 - Favorites: save a message, selected text, a code block or an image with ☆ or by dragging it into the panel; drag it into another AI to insert the text with images attached.
 - Also: prompt library (type ":" in a chat box, with fill-in blanks), export a chat as Markdown, PDF, text, HTML or JSON, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
-- Does not: summarize for you, send messages by itself, use any server or AI service, or collect analytics. Data stays in the browser on your computer. Once Pro is available, the only outside request is a license key check with Polar, made only if you enter a key.
+- Does not: summarize for you, send messages by itself, use any AI service, collect your AI chats, or collect analytics. Chats, folders, favorites and prompts stay in the browser on your computer; the server holds only your account, the monthly hand-over count and payment status.
 
 - [amongAI on the Chrome Web Store](https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd)
 - [amongAI](https://appscape.io/amongai/): what it does and privacy summary

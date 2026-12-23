@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>amongAI: Cross AI Session Manager – Chrome 확장 | 앱스케이프</title>
-  <meta name="description" content="무료 Chrome 확장. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘기세요. 계정도 서버도 없습니다.">
+  <meta name="description" content="무료 Chrome 확장. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘기세요. 대화는 내 브라우저에만 남습니다.">
   <link rel="canonical" href="https://appscape.io/ko/amongai/">
   <link rel="alternate" hreflang="en" href="https://appscape.io/amongai/">
   <link rel="alternate" hreflang="ko" href="https://appscape.io/ko/amongai/">
@@ -34,7 +34,7 @@
       "name": "amongAI",
       "alternateName": "amongAI: Cross AI Session Manager",
       "url": "https://appscape.io/ko/amongai/",
-      "description": "amongAI는 앱스케이프가 만든 무료 Chrome 확장입니다. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘길 수 있습니다. 계정과 서버가 없어 데이터는 브라우저 안에만 남습니다. 무료로 한 달 300회 넘기기, amongAI Pro는 무제한입니다.",
+      "description": "amongAI는 앱스케이프가 만든 무료 Chrome 확장입니다. ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘길 수 있습니다. Google로 로그인해 쓰며, amongAI는 AI 대화를 수집하지 않습니다. 대화는 브라우저 안에만 남습니다. 무료로 한 달 300회 넘기기, amongAI Pro는 무제한입니다.",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome",
       "inLanguage": ["ko", "en", "ja"],
@@ -121,8 +121,8 @@
     <div class="container">
       <h1>amongAI</h1>
       <p class="updated">Cross AI Session Manager</p>
-      <p class="store-cta"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd" rel="noopener">Chrome에 추가</a><span class="store-cta-note">무료 · Chrome 확장</span></p>
-      <p class="lead"><strong>ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘기세요.</strong> amongAI는 앱스케이프가 만든 무료 Chrome 확장입니다. 계정이 필요 없습니다.</p>
+      <p class="store-cta"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd" rel="noopener">Chrome에 추가</a><span class="store-cta-note">무료로 시작 · Chrome 확장</span></p>
+      <p class="lead"><strong>ChatGPT·Claude·Gemini 대화를 한곳에서 찾아, 필요한 부분만 다른 AI로 넘기세요.</strong> amongAI는 앱스케이프가 만든 Chrome 확장입니다. 무료로 쓸 수 있고, 원하면 Pro를 고를 수 있습니다. Google로 로그인해 시작합니다.</p>
 
       <h2>할 수 있는 일</h2>
       <ul>
@@ -136,21 +136,21 @@
 
       <h2>개인정보</h2>
       <ul>
-        <li>대화 목록, 열어 본 대화의 본문, 프롬프트, 설정은 이 컴퓨터의 브라우저 안에만 저장됩니다.</li>
-        <li>앱스케이프는 amongAI용 서버를 두지 않으며, 이 데이터를 받지 않습니다.</li>
+        <li><strong>amongAI는 당신의 AI 대화를 수집하지 않습니다.</strong> 대화 목록, 사용한 대화의 본문, 폴더, 즐겨찾기, 프롬프트, 검색 기록은 이 컴퓨터의 브라우저 안에만 있습니다.</li>
+        <li>서버에는 계정(Google의 이메일·이름·프로필 사진), 이번 달에 넘긴 횟수, 결제 상태만 저장합니다.</li>
         <li>분석·추적·광고가 없습니다. AI 사이트의 로그인 쿠키나 토큰은 저장하지도, 어디로 보내지도 않습니다.</li>
         <li>메시지를 스스로 보내지 않고, 요약하거나 AI 서비스를 쓰지도 않습니다.</li>
-        <li>Pro를 구매하면 확장이 결제 대행사 Polar에 라이선스 키를 하루에 한 번쯤 확인합니다. 보내는 것은 키뿐이며 대화는 보내지 않습니다.</li>
+        <li>설정에서 언제든 계정을 삭제할 수 있습니다.</li>
       </ul>
       <p>자세한 내용은 <a href="/ko/amongai/privacy">개인정보 처리방침</a>을 확인하세요.</p>
 
       <h2 id="pricing">요금</h2>
       <ul>
-        <li><strong>무료.</strong> 보기, 검색, 즐겨찾기, 프롬프트 모음, 내보내기, 백업은 무료·무제한입니다. 다른 AI로 넘기기(AI 입력창에 대화 내용 넣기)는 한 달에 300회까지 무료입니다. 여러 대화를 한 번에 넣어도 1회이고, 프롬프트만 넣는 것은 세지 않습니다. 300회를 넘기면 클립보드에 복사해 주므로 직접 붙여 넣을 수 있습니다. 매달 1일에 다시 채워집니다.</li>
+        <li><strong>무료.</strong> 보기, 검색, 즐겨찾기, 프롬프트 모음, 내보내기, 백업은 무료·무제한입니다. 다른 AI로 넘기기(AI 입력창에 대화 내용 넣기)는 한 달에 300회까지 무료입니다. 여러 대화를 한 번에 넣어도 1회이고, 프롬프트만 넣는 것은 세지 않습니다. 300회를 넘기면 내용을 복사해 직접 붙여 넣을 수 있습니다. 매달 1일에 다시 채워집니다.</li>
         <li><strong>Pro.</strong> 넘기기 무제한. 월 US$2.99, 연 US$19.99, 또는 평생 이용 US$49.99(1회 결제).</li>
       </ul>
-      <p class="store-cta"><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_lnbOf1Z6GaIQhQTdS6z6Q182q8k8WN6VbGbLp0t9xDF" rel="noopener">Pro 연간 · US$19.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_uK2JFAJvmUhjgeDD6BJGPnYlmx1NHGDRuT5WP0ZH3mM" rel="noopener">월간 · US$2.99</a> <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_xqmmhV4FR7mDgJjx80pcQHwgjGVMAxhcXyYzL3Pzfpm" rel="noopener">평생 · US$49.99</a></p>
-      <p>Pro는 판매 대행자(Merchant of Record)인 <a href="https://polar.sh" rel="noopener">Polar</a>를 통해 판매되며, 결제와 세금은 Polar가 처리합니다. 결제하면 Polar가 라이선스 키를 이메일로 보냅니다. amongAI › 설정 › amongAI Pro에 붙여 넣으면 됩니다(계정 필요 없음). 요금제 변경·해지·키 다시 보기는 <a href="https://polar.sh/appscape-inc/portal" rel="noopener">고객 포털</a>에서 할 수 있습니다. 최초 구매 후 14일 안에는 전액 환불됩니다(contact@appscape.io). 자세한 내용은 <a href="/ko/amongai/terms">이용약관</a>을 확인하세요.</p>
+      <p><strong>Pro 시작하기:</strong> <a href="https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd" rel="noopener">amongAI를 설치</a>하고 Google로 로그인한 뒤, 설정 › 계정에서 요금제를 고르세요. 그 계정을 쓰는 모든 컴퓨터에서 자동으로 Pro가 켜집니다.</p>
+      <p>Pro는 판매 대행자(Merchant of Record)인 <a href="https://polar.sh" rel="noopener">Polar</a>를 통해 판매되며, 결제와 세금은 Polar가 처리합니다. 요금제 변경, 해지, 영수증은 설정 › 계정이나 <a href="https://polar.sh/appscape-inc/portal" rel="noopener">고객 포털</a>에서 할 수 있습니다. 최초 구매 후 14일 안에는 전액 환불됩니다(contact@appscape.io). 자세한 내용은 <a href="/ko/amongai/terms">이용약관</a>을 확인하세요.</p>
     </div>
   </main>
 
