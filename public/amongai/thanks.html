@@ -25,7 +25,7 @@
     </div>
   </main>
   <script>
-    if (/^ko\b/i.test(navigator.language)) {
+    if ((navigator.languages || [navigator.language]).some(function (l) { return /^ko\b/i.test(l); })) {
       document.documentElement.lang = 'ko';
       document.title = '결제 완료 | amongAI';
       document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.dataset.l !== 'ko'; });
