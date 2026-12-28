@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#2f6fde"/>
+  <!-- 왼쪽 대화(원본) -->
+  <path d="M22 30h44a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H40l-12 10v-10h-6a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10z" fill="#ffffff"/>
+  <!-- 오른쪽 대화(대상) -->
+  <path d="M62 58h44a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10h-6v10l-12-10H62a10 10 0 0 1-10-10V68a10 10 0 0 1 10-10z" fill="#9cc0ff" stroke="#2f6fde" stroke-width="5"/>
+  <!-- 넘겨주는 화살표 -->
+  <path d="M70 78h24m-9-9 9 9-9 9" fill="none" stroke="#2f6fde" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

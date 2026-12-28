@@ -625,6 +625,15 @@ address { font-style: normal; }
 }
 .shots figure { flex: 0 0 200px; margin: 0; scroll-snap-align: start; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--bg-alt); }
+.shots--wide figure { flex-basis: min(88%, 600px); }
+.shots--wide img { border: 1px solid var(--border); border-radius: 14px; }
+.legal .demo { margin: 32px 0 0; }
+.demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-alt); }
+.demo figcaption { margin-top: 8px; color: var(--text-muted); font-size: 14px; line-height: 1.4; }
+.legal .product-logo { margin: 0 0 20px; }
+.legal .store-badge { margin-top: 20px; }
+.store-badge a { display: inline-block; }
+.store-badge img { display: block; width: 206px; height: auto; }
 .shots figcaption { margin-top: 8px; color: var(--text-muted); font-size: 14px; line-height: 1.4; }
 .table-scroll { margin-top: 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .compare { width: 100%; min-width: 700px; table-layout: fixed; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
