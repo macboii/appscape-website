@@ -33,9 +33,10 @@ amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, availa
 - See everything: one side panel lists chats from ChatGPT, Claude and Gemini by project (Gemini: notebook), chat, turn (a question and its answer) and single message.
 - Find: searches titles and the text of chats you've opened; tolerant of small typos, Korean initial consonants and Korean/English spelling (excel ↔ 엑셀).
 - Drag to hand over: drag a project, chat, turn or single message onto another AI's chat box and it is put in (long content goes in as a file). You always press send yourself.
+- Several at once: Shift-drag or Ctrl/⌘-click to select chats, turns, messages or favorites, then drag them together (up to 10 chats at a time).
 - Search, then send: tick search results (or send them all) to an open chat or a new chat in another AI.
 - Favorites: save a message, selected text, a code block or an image with ☆ or by dragging it into the panel; drag it into another AI to insert the text with images attached.
-- Also: prompt library (type ":" in a chat box, with fill-in blanks), export a chat as Markdown, PDF, text, HTML or JSON, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
+- Also: prompt library (type ":" in a chat box, with fill-in blanks), export a chat as Markdown, PDF, text, HTML or JSON, export a whole project as one Markdown file, backup file. Shortcuts Alt+Shift+A (panel), Alt+Shift+P (prompts).
 - Does not: summarize for you, send messages by itself, use any AI service, collect your AI chats, or collect analytics. Chats, folders, favorites and prompts stay in the browser on your computer; the server holds only basic account details, the monthly hand-over count, payment status and error reports without chat content.
 
 - [amongAI on the Chrome Web Store](https://chromewebstore.google.com/detail/amongai-cross-ai-session/iegpkncmkfkpeedgeonkmbaffbibbpnd)
