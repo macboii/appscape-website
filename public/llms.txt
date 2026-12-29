@@ -45,13 +45,6 @@ amongAI: Cross AI Session Manager is a free Chrome extension by Appscape, availa
 - [amongAI Privacy Policy](https://appscape.io/amongai/privacy)
 - [amongAI Terms of Use, including refunds](https://appscape.io/amongai/terms)
 
-## minihouse (미니하우스)
-
-A cozy life-simulation game for iPhone where you decorate your own small world.
-
-- [minihouse on the App Store](https://apps.apple.com/app/id6835686054)
-- [minihouse.io](https://minihouse.io)
-
 ## Linkup (formerly DoubleBump, 더블범프)
 
 Linkup ("Map Your Connections", Korean: 나만의 인맥 지도) is a mobile app by Appscape that keeps a personal network map of the people you actually met. It is the new name of DoubleBump and is coming soon to iPhone and Android. Until that update is out, the app is on the App Store and Google Play as DoubleBump, where two people connect by bumping phones twice.
